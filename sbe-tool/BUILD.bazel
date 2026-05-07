@@ -1,0 +1,11 @@
+load("@rules_java//java:java_binary.bzl", "java_binary")
+
+
+java_binary(
+    name = "sbe-tool",
+    srcs = glob(["src/main/java/uk/co/real_logic/sbe/**/*.java"]),
+    main_class = "uk.co.real_logic.sbe.SbeTool",
+    deps = [
+        "@maven//:org_agrona_agrona",
+    ],
+)
